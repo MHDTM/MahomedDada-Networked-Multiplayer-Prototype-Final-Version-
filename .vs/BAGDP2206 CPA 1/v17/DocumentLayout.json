@@ -1,0 +1,290 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{95E911E0-E6DA-0C0E-C6CF-0807E4F83189}|Assembly-CSharp.csproj|C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Assets\\Scripts\\NetworkScripts\\NetworkProjectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95E911E0-E6DA-0C0E-C6CF-0807E4F83189}|Assembly-CSharp.csproj|solutionrelative:Assets\\Scripts\\NetworkScripts\\NetworkProjectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95E911E0-E6DA-0C0E-C6CF-0807E4F83189}|Assembly-CSharp.csproj|c:\\users\\mhd new\\unity projects\\bagdp2206 cpa 1\\assets\\scripts\\networkscripts\\enemyhealth_net.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95E911E0-E6DA-0C0E-C6CF-0807E4F83189}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\networkscripts\\enemyhealth_net.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95E911E0-E6DA-0C0E-C6CF-0807E4F83189}|Assembly-CSharp.csproj|c:\\users\\mhd new\\unity projects\\bagdp2206 cpa 1\\assets\\scripts\\networkscripts\\networkplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95E911E0-E6DA-0C0E-C6CF-0807E4F83189}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\networkscripts\\networkplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95E911E0-E6DA-0C0E-C6CF-0807E4F83189}|Assembly-CSharp.csproj|C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\assets\\scripts\\networkscripts\\networkgamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95E911E0-E6DA-0C0E-C6CF-0807E4F83189}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\networkscripts\\networkgamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95E911E0-E6DA-0C0E-C6CF-0807E4F83189}|Assembly-CSharp.csproj|c:\\users\\mhd new\\unity projects\\bagdp2206 cpa 1\\assets\\scripts\\networkscripts\\scoredisplayui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95E911E0-E6DA-0C0E-C6CF-0807E4F83189}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\networkscripts\\scoredisplayui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95E911E0-E6DA-0C0E-C6CF-0807E4F83189}|Assembly-CSharp.csproj|C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Assets\\Scripts\\NetworkScripts\\GoalControllerNet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95E911E0-E6DA-0C0E-C6CF-0807E4F83189}|Assembly-CSharp.csproj|solutionrelative:Assets\\Scripts\\NetworkScripts\\GoalControllerNet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95E911E0-E6DA-0C0E-C6CF-0807E4F83189}|Assembly-CSharp.csproj|C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\assets\\scripts\\pausemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95E911E0-E6DA-0C0E-C6CF-0807E4F83189}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\pausemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95E911E0-E6DA-0C0E-C6CF-0807E4F83189}|Assembly-CSharp.csproj|C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\assets\\scripts\\networkscripts\\mainmenunet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95E911E0-E6DA-0C0E-C6CF-0807E4F83189}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\networkscripts\\mainmenunet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95E911E0-E6DA-0C0E-C6CF-0807E4F83189}|Assembly-CSharp.csproj|C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Assets\\Scripts\\NetworkScripts\\CameraFollowLocal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95E911E0-E6DA-0C0E-C6CF-0807E4F83189}|Assembly-CSharp.csproj|solutionrelative:Assets\\Scripts\\NetworkScripts\\CameraFollowLocal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95E911E0-E6DA-0C0E-C6CF-0807E4F83189}|Assembly-CSharp.csproj|C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Assets\\Scripts\\NetworkScripts\\GameUIManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95E911E0-E6DA-0C0E-C6CF-0807E4F83189}|Assembly-CSharp.csproj|solutionrelative:Assets\\Scripts\\NetworkScripts\\GameUIManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Library\\PackageCache\\com.unity.netcode.gameobjects@1.11.0\\Runtime\\Core\\NetworkManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.netcode.gameobjects@1.11.0\\Runtime\\Core\\NetworkManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Library\\PackageCache\\com.unity.netcode.gameobjects@1.11.0\\Runtime\\Spawning\\NetworkSpawnManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.netcode.gameobjects@1.11.0\\Runtime\\Spawning\\NetworkSpawnManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95E911E0-E6DA-0C0E-C6CF-0807E4F83189}|Assembly-CSharp.csproj|C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Assets\\Scripts\\NetworkScripts\\NetworkCollectable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95E911E0-E6DA-0C0E-C6CF-0807E4F83189}|Assembly-CSharp.csproj|solutionrelative:Assets\\Scripts\\NetworkScripts\\NetworkCollectable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95E911E0-E6DA-0C0E-C6CF-0807E4F83189}|Assembly-CSharp.csproj|C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Assets\\Scripts\\NetworkScripts\\EnemyChase2D_Net.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95E911E0-E6DA-0C0E-C6CF-0807E4F83189}|Assembly-CSharp.csproj|solutionrelative:Assets\\Scripts\\NetworkScripts\\EnemyChase2D_Net.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95E911E0-E6DA-0C0E-C6CF-0807E4F83189}|Assembly-CSharp.csproj|C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Assets\\Scripts\\EndScreenManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95E911E0-E6DA-0C0E-C6CF-0807E4F83189}|Assembly-CSharp.csproj|solutionrelative:Assets\\Scripts\\EndScreenManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95E911E0-E6DA-0C0E-C6CF-0807E4F83189}|Assembly-CSharp.csproj|C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Assets\\Scripts\\MainMenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95E911E0-E6DA-0C0E-C6CF-0807E4F83189}|Assembly-CSharp.csproj|solutionrelative:Assets\\Scripts\\MainMenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EnemyHealth_Net.cs",
+              "DocumentMoniker": "C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Assets\\Scripts\\NetworkScripts\\EnemyHealth_Net.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\NetworkScripts\\EnemyHealth_Net.cs",
+              "ToolTip": "C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Assets\\Scripts\\NetworkScripts\\EnemyHealth_Net.cs",
+              "RelativeToolTip": "Assets\\Scripts\\NetworkScripts\\EnemyHealth_Net.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T12:46:37.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ScoreDisplayUI.cs",
+              "DocumentMoniker": "C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Assets\\Scripts\\NetworkScripts\\ScoreDisplayUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\NetworkScripts\\ScoreDisplayUI.cs",
+              "ToolTip": "C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Assets\\Scripts\\NetworkScripts\\ScoreDisplayUI.cs",
+              "RelativeToolTip": "Assets\\Scripts\\NetworkScripts\\ScoreDisplayUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T10:30:16.222Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PauseManager.cs",
+              "DocumentMoniker": "C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Assets\\Scripts\\PauseManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PauseManager.cs",
+              "ToolTip": "C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Assets\\Scripts\\PauseManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PauseManager.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAswCUAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T15:10:34.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainMenuNet.cs",
+              "DocumentMoniker": "C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Assets\\Scripts\\NetworkScripts\\MainMenuNet.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\NetworkScripts\\MainMenuNet.cs",
+              "ToolTip": "C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Assets\\Scripts\\NetworkScripts\\MainMenuNet.cs",
+              "RelativeToolTip": "Assets\\Scripts\\NetworkScripts\\MainMenuNet.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAswB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T20:49:37.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CameraFollowLocal.cs",
+              "DocumentMoniker": "C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Assets\\Scripts\\NetworkScripts\\CameraFollowLocal.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\NetworkScripts\\CameraFollowLocal.cs",
+              "ToolTip": "C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Assets\\Scripts\\NetworkScripts\\CameraFollowLocal.cs",
+              "RelativeToolTip": "Assets\\Scripts\\NetworkScripts\\CameraFollowLocal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T20:48:09.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EnemyChase2D_Net.cs",
+              "DocumentMoniker": "C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Assets\\Scripts\\NetworkScripts\\EnemyChase2D_Net.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\NetworkScripts\\EnemyChase2D_Net.cs",
+              "ToolTip": "C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Assets\\Scripts\\NetworkScripts\\EnemyChase2D_Net.cs",
+              "RelativeToolTip": "Assets\\Scripts\\NetworkScripts\\EnemyChase2D_Net.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAUwFsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T20:47:24.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NetworkProjectile.cs",
+              "DocumentMoniker": "C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Assets\\Scripts\\NetworkScripts\\NetworkProjectile.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\NetworkScripts\\NetworkProjectile.cs",
+              "ToolTip": "C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Assets\\Scripts\\NetworkScripts\\NetworkProjectile.cs",
+              "RelativeToolTip": "Assets\\Scripts\\NetworkScripts\\NetworkProjectile.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAswD0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T20:44:17.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NetworkGameManager.cs",
+              "DocumentMoniker": "C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Assets\\Scripts\\NetworkScripts\\NetworkGameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\NetworkScripts\\NetworkGameManager.cs",
+              "ToolTip": "C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Assets\\Scripts\\NetworkScripts\\NetworkGameManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\NetworkScripts\\NetworkGameManager.cs",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAwwK4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T20:42:56.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GameUIManager.cs",
+              "DocumentMoniker": "C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Assets\\Scripts\\NetworkScripts\\GameUIManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\NetworkScripts\\GameUIManager.cs",
+              "ToolTip": "C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Assets\\Scripts\\NetworkScripts\\GameUIManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\NetworkScripts\\GameUIManager.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAYwBcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T07:11:06.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NetworkPlayer.cs",
+              "DocumentMoniker": "C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Assets\\Scripts\\NetworkScripts\\NetworkPlayer.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\NetworkScripts\\NetworkPlayer.cs",
+              "ToolTip": "C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Assets\\Scripts\\NetworkScripts\\NetworkPlayer.cs",
+              "RelativeToolTip": "Assets\\Scripts\\NetworkScripts\\NetworkPlayer.cs",
+              "ViewState": "AgIAAOIAAAAAAAAAAAAUwAkBAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T20:41:57.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "NetworkManager.cs",
+              "DocumentMoniker": "C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Library\\PackageCache\\com.unity.netcode.gameobjects@1.11.0\\Runtime\\Core\\NetworkManager.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.netcode.gameobjects@1.11.0\\Runtime\\Core\\NetworkManager.cs",
+              "ToolTip": "C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Library\\PackageCache\\com.unity.netcode.gameobjects@1.11.0\\Runtime\\Core\\NetworkManager.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.netcode.gameobjects@1.11.0\\Runtime\\Core\\NetworkManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T16:45:54.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GoalControllerNet.cs",
+              "DocumentMoniker": "C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Assets\\Scripts\\NetworkScripts\\GoalControllerNet.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\NetworkScripts\\GoalControllerNet.cs",
+              "ToolTip": "C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Assets\\Scripts\\NetworkScripts\\GoalControllerNet.cs",
+              "RelativeToolTip": "Assets\\Scripts\\NetworkScripts\\GoalControllerNet.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAUwCIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T20:50:23.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "NetworkSpawnManager.cs",
+              "DocumentMoniker": "C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Library\\PackageCache\\com.unity.netcode.gameobjects@1.11.0\\Runtime\\Spawning\\NetworkSpawnManager.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.netcode.gameobjects@1.11.0\\Runtime\\Spawning\\NetworkSpawnManager.cs",
+              "ToolTip": "C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Library\\PackageCache\\com.unity.netcode.gameobjects@1.11.0\\Runtime\\Spawning\\NetworkSpawnManager.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.netcode.gameobjects@1.11.0\\Runtime\\Spawning\\NetworkSpawnManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T05:40:37.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "NetworkCollectable.cs",
+              "DocumentMoniker": "C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Assets\\Scripts\\NetworkScripts\\NetworkCollectable.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\NetworkScripts\\NetworkCollectable.cs",
+              "ToolTip": "C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Assets\\Scripts\\NetworkScripts\\NetworkCollectable.cs",
+              "RelativeToolTip": "Assets\\Scripts\\NetworkScripts\\NetworkCollectable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T06:07:49.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EndScreenManager.cs",
+              "DocumentMoniker": "C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Assets\\Scripts\\EndScreenManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\EndScreenManager.cs",
+              "ToolTip": "C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Assets\\Scripts\\EndScreenManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\EndScreenManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T14:55:56.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MainMenu.cs",
+              "DocumentMoniker": "C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Assets\\Scripts\\MainMenu.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MainMenu.cs",
+              "ToolTip": "C:\\Users\\MHD NEW\\Unity Projects\\BAGDP2206 CPA 1\\Assets\\Scripts\\MainMenu.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MainMenu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T14:55:51.047Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
